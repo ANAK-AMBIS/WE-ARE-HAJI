@@ -45,7 +45,7 @@ export const team: Member[] = [
     id: "hanung",
     name: "Hanung",
     role: "Software Engineer | Informatics Student",
-    photo: "/asset/asset-hanung/pp-hanung.png",
+    photo: "/members/hanung/photo.png",
     photoPosition: "50% 15%",
     bio: "",
     portfolio: [],
@@ -55,9 +55,9 @@ export const team: Member[] = [
     id: "arfa",
     name: "Arfa",
     role: "Senior Developer | Informatics Student",
-    photo: "/asset/asset-arfa/arfa.jpg",
+    photo: "/members/arfa/photo.jpg",
     bio: "Mahasiswa Program Studi Teknik Informatika di Institut Teknologi Sumatera (ITERA). Ex Immo 118 & Top Indonesia Beatrix😎😝",
-    cvUrl: "/asset/asset-arfa/cv-arfa.pdf",
+    cvUrl: "/members/arfa/cv.pdf",
     portfolio: [{ label: "arfaraditya.my.id", url: "https://arfaraditya.my.id" }],
     experience: [
       {
@@ -86,7 +86,7 @@ export const team: Member[] = [
     id: "jeremi",
     name: "Jeremi",
     role: "Techtusiast",
-    photo: "/foto-jeremi.webp",
+    photo: "/members/jeremi/photo.webp",
     bio: "Informatics student & Freelance Web Developer. Saya membangun antarmuka modern dengan React & Next.js, fokus pada performa, aksesibilitas, dan pengalaman pengguna yang bersih.",
     cvUrl: "https://jere.work/cv",
     portfolio: [
@@ -103,9 +103,9 @@ export const team: Member[] = [
     id: "irfan",
     name: "Irfan",
     role: "Full-Stack Developer | Informatics Student",
-    photo: "/asset/asset-irfan/gambar-pp-irfan.png",
+    photo: "/members/irfan/photo.png",
     bio: "Mahasiswa Informatika semester 5 yang berfokus pada pengembangan perangkat lunak, Artificial Intelegence. Aktif berorganisasi dan selalu terbuka untuk belajar teknologi baru serta berkolaborasi dalam tim untuk menciptakan solusi digital.",
-    cvUrl: "/Irfan-Ramadhan-resume-2.pdf",
+    cvUrl: "/members/irfan/cv.pdf",
     portfolio: [
       { label: "GitHub", url: "https://github.com/irfanramadhan123" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/irfan-ramadhan" },
@@ -125,19 +125,19 @@ export const team: Member[] = [
         title: "S1 Teknik Informatika - Institut Teknologi Sumatera",
         year: "2024 - Sekarang",
         desc: "Fokus pada Rekayasa Perangkat Lunak dan Artificial Intelegence. IPK: 3.8/4.0",
-        image: "/asset/asset-irfan/logo-itera.png"
+        image: "/members/irfan/education/logo-itera.png"
       },
       {
         title: "MAN 1 Metro ",
         year: "2021 - 2024",
         desc: "Jurusan MIPA.",
-        image: "/asset/asset-irfan/man-1-metro.jpg"
+        image: "/members/irfan/education/man-1-metro.jpg"
       },
       {
         title: "SMP Muhammadiyah Ahmad Dahlan Metro",
         year: "2018 - 2021",
         desc: "Pendidikan Menengah Pertama.",
-        image: "/asset/asset-irfan/logo-muad.jpg"
+        image: "/members/irfan/education/logo-muad.jpg"
       }
     ],
     organizations: [
@@ -145,13 +145,13 @@ export const team: Member[] = [
         title: "Staff Ekstra Campus - Himpunan Mahasiswa Informatika",
         year: "2026 - sekarang",
         desc: "Sebagai delegari HMIF ITERA, bertugas untuk menjalin hubungan dengan organisasi dan Himpunan lain.",
-        image: "/asset/asset-irfan/hmif-itera.jpg"
+        image: "/members/irfan/organizations/hmif-itera.jpg"
       },
       {
         title: "Purna Paskibraka Indonesia",
         year: "2022 - sekarang",
         desc: "Anggota Purna Paskibraka Indonesia Cabang Kota Metro.",
-        image: "/asset/asset-irfan/logo-ppi.jpg"
+        image: "/members/irfan/organizations/logo-ppi.jpg"
       }
     ],
     committees: [
@@ -180,14 +180,14 @@ export const team: Member[] = [
         year: "2023",
         desc: "Aplikasi pelacakan finansial full-stack dengan visualisasi data grafik interaktif (Recharts), keamanan login berbasis JWT & Google OAuth, serta manajemen database PostgreSQL.",
         url: "https://github.com/irfanramadhan123/Pencatatan_Keuangan",
-        image: "/asset/asset-irfan/ss-uangku.png"
+        image: "/members/irfan/projects/uangku.png"
       },
       {
         title: "Interactive Birthday Gift Website (pippiyy)",
         year: "2024",
         desc: "Kado digital interaktif yang mengimplementasikan amplop Wax Seal animatif, Polaroid Photo Wall, dan pemutar musik latar. Dibangun menggunakan Next.js & React 19.",
         url: "https://github.com/irfanramadhan123/pippiyy",
-        image: "/asset/asset-irfan/ss_pippiy.png"
+        image: "/members/irfan/projects/pippiy.png"
       },
 
     ],

@@ -1,7 +1,7 @@
 import Link from "next/link"
 // hanung ganteng izin tampil
 import { getMember, getAdjacent } from "@/data/team"
-import { JereBackLink, JereMemberNav, jereSkills } from "@/components/jeremi-sections"
+import { JereBackLink, JereMemberNav, jereSkills } from "@/components/member/jeremi-sections"
 
 export default function JeremiPage() {
   const member = getMember("jeremi")!
