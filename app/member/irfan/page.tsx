@@ -3,8 +3,8 @@
 
 import { useState, useEffect, useRef } from "react"
 import { getMember, getAdjacent } from "@/data/team"
-import { BackLink, MemberNav } from "@/components/member-sections"
-import FadeIn from "@/components/FadeIn"
+import { BackLink, MemberNav } from "@/components/member/member-sections"
+import FadeIn from "@/components/ui/FadeIn"
 
 /* ── Ikon teknologi ───────────────────────────────────────── */
 const SKILL_INFO: Record<string, { icon: React.ReactNode; tone: string; desc: string }> = {

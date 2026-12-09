@@ -1,7 +1,7 @@
 // hanung ganteng izin tampil
-import Hero from "@/components/Hero"
-import TeamGrid from "@/components/TeamGrid"
-import Footer from "@/components/Footer"
+import Hero from "@/components/layout/Hero"
+import TeamGrid from "@/components/team/TeamGrid"
+import Footer from "@/components/layout/Footer"
 
 export default function Home() {
   return (
